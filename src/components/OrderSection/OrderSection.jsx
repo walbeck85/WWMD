@@ -1,9 +1,13 @@
 import './OrderSection.css';
 
+// Paste the Google Form URL here; the button enables itself once it is set.
+const ORDER_FORM_URL = '';
+
 function OrderSection() {
+  const ordersOpen = Boolean(ORDER_FORM_URL);
+
   const handleOrderClick = () => {
-    // Will link to external Google Form
-    window.open('#', '_blank');
+    window.open(ORDER_FORM_URL, '_blank', 'noopener');
   };
 
   return (
@@ -36,8 +40,9 @@ function OrderSection() {
             className="order-section__cta btn btn--primary"
             type="button"
             onClick={handleOrderClick}
+            disabled={!ordersOpen}
           >
-            Order Now
+            {ordersOpen ? 'Order Now' : 'Orders open soon'}
           </button>
         </div>
       </div>

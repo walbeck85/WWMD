@@ -52,6 +52,9 @@
 .btn--primary:hover { background: var(--color-accent-deep); translate: 0 -2px; }
 .btn--primary:active { translate: 4px 5px; box-shadow: 0 0 0 5px var(--color-white), var(--shadow-press); }
 .btn--primary:focus-visible { outline-offset: 9px; }
+.btn--primary:disabled,
+.btn--primary:disabled:hover,
+.btn--primary:disabled:active { background: var(--color-accent); translate: none; box-shadow: 0 0 0 5px var(--color-white), var(--shadow-card); }
 
 @media (prefers-reduced-motion: reduce) {
   .btn, .btn--primary:hover, .btn--primary:active { translate: none; }
