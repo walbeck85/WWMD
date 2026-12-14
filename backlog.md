@@ -11,7 +11,6 @@ Live at https://what-would-murphy-do.vercel.app. Vercel builds production from `
 
 ### Ready to pick up
 
-- [ ] **README.** Still the Vite template. Replace it with what the site is, how to run it (`npm install`, `npm run dev`), and how it deploys.
 - [ ] **ESLint config.** `.eslintignore` is no longer read by ESLint 9 and prints a warning on every lint. Move its entries into `ignores` in `eslint.config.js`, then delete `.eslintignore`. Check whether `.eslintrc.cjs` is still used.
 - [ ] **Social preview.** No `og:` or `twitter:` meta tags, so shared links show no image or description.
 - [ ] **No-JS fallback.** This is a client-only React app, so a visitor without JavaScript sees a blank page. A `<noscript>` line in `index.html` would cover it.
@@ -35,6 +34,7 @@ Live at https://what-would-murphy-do.vercel.app. Vercel builds production from `
 - [x] **Hero image as a 1280px WebP** (`cb776ee`): 1.27 MB down to 486 KB, with no visible difference at 1:1.
 - [x] **Disabled Order Now until the form exists** (`5b47078`). It used to open a blank tab.
 - [x] **Favicon from Murphy's hedcut.** `public/favicon-32.png` (round crop of his head) and `public/apple-touch-icon.png` (180px). Removed Vite's `vite.svg`.
+- [x] **README.** Replaced the Vite template with what the site is, how to run and deploy it, where things live, and how to turn on orders.
 
 ## Notes
 
