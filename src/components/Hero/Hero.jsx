@@ -1,6 +1,6 @@
 import './Hero.css';
 import BoopButton from '../BoopButton/BoopButton';
-import murphyImage from '../../assets/images/murphy-hedcut.jpg';
+import murphyImage from '../../assets/images/murphy-hedcut.webp';
 
 function Hero({ onBoop }) {
   return (
@@ -22,8 +22,8 @@ function Hero({ onBoop }) {
               src={murphyImage}
               alt="Murphy, a black Labrador Retriever, in hedcut illustration style"
               className="hero__image"
-              width="2000"
-              height="2000"
+              width="1280"
+              height="1280"
               fetchPriority="high"
             />
           </button>
