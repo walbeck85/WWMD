@@ -3,11 +3,12 @@ import './BoopButton.css';
 function BoopButton({ onClick }) {
   return (
     <button
-      className="boop-button"
+      className="boop-button btn btn--primary"
+      type="button"
       onClick={onClick}
       aria-label="Boop Murphy's snoot"
     >
-      <span className="boop-button__hidden-text">Boop</span>
+      Boop
     </button>
   );
 }
