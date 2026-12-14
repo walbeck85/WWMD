@@ -23,7 +23,7 @@ Not committed (intentionally): `.hallmark/` (Hallmark's before/after screenshots
 - The Vercel MCP connector returned 403 for this team. Use the `vercel` CLI (logged in as walbeck85) instead.
 
 ## Next steps
-When Will has the Google Form, paste its URL into `ORDER_FORM_URL` at `src/components/OrderSection/OrderSection.jsx:4` and push to `main`. Until then, pick up the "Ready to pick up" items in `backlog.md`, starting with the social preview tags in `index.html`.
+When Will has the Google Form, paste its URL into `ORDER_FORM_URL` at `src/components/OrderSection/OrderSection.jsx:4` and push to `main`. Until then, pick up the "Ready to pick up" items in `backlog.md`, starting with the no-JavaScript fallback in `index.html`.
 
 ## Key decisions
 - **Sticker theme:** the hedcut already reads as a die-cut sticker, and Murphy's pink tongue and tag fit its hot pink.

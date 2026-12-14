@@ -12,7 +12,6 @@ Live at https://what-would-murphy-do.vercel.app. Vercel builds production from `
 ### Ready to pick up
 
 - [ ] **Unused lint packages.** `eslint-plugin-react` and `eslint-config-prettier` were only used by the deleted `.eslintrc.cjs`. Either remove them from `package.json` or add them to `eslint.config.js`.
-- [ ] **Social preview.** No `og:` or `twitter:` meta tags, so shared links show no image or description.
 - [ ] **No-JS fallback.** This is a client-only React app, so a visitor without JavaScript sees a blank page. A `<noscript>` line in `index.html` would cover it.
 
 ### Ideas (not committed to)
@@ -36,6 +35,7 @@ Live at https://what-would-murphy-do.vercel.app. Vercel builds production from `
 - [x] **Favicon from Murphy's hedcut.** `public/favicon-32.png` (round crop of his head) and `public/apple-touch-icon.png` (180px). Removed Vite's `vite.svg`.
 - [x] **README.** Replaced the Vite template with what the site is, how to run and deploy it, where things live, and how to turn on orders.
 - [x] **ESLint config.** Moved the ignores into `eslint.config.js` and deleted `.eslintignore` and `.eslintrc.cjs`, which ESLint 9 doesn't read. Lint now runs without the warning.
+- [x] **Social preview.** Meta description, canonical, Open Graph and Twitter tags in `index.html`. Share card `public/og-image.jpg` (1200x630) is rendered from the site's own tokens: the title, tagline and portrait sticker. The URLs are absolute to `what-would-murphy-do.vercel.app`, so update them if the domain changes.
 
 ## Notes
 
