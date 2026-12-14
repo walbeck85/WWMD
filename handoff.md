@@ -7,7 +7,7 @@ Run the Hallmark design skill on the WWMD site, test it, and ship it to producti
 Shipped. Production (https://what-would-murphy-do.vercel.app) runs `5b47078`, which Vercel built from `main`. Work happened on branch `claude/hallmark-skill-production-09c65a` (a worktree) and was pushed straight to `main` as fast-forwards; no PR. The two biggest gaps are waiting on Will: the order form URL and a sweatshirt photo.
 
 ## Files in Flight
-None — all changes committed. `backlog.md` and this file are committed on the branch but not pushed to `main`.
+None — all changes committed and pushed to `main`.
 
 ## Changed
 Committed and pushed: 16 files changed, 351 insertions(+), 257 deletions(-) since `12b3d5a`
